@@ -3,7 +3,7 @@
     "description": "Move a CodeIgniter 4 app's logins to Keycloak SSO: routes, filters, user linking, logout, bearer tokens for mobile APIs and user/password import.",
     "version": "1.0.0",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.1",
         "deron/keycloak-php": "^1.0"
